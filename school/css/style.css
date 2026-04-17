@@ -1,0 +1,182 @@
+/* 全局初始化 */
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+body {
+    text-align: center;
+    font-size: 20px;
+}
+
+/* 页面头部 */
+header {
+    width: 1200px;
+    height: 100px;
+    margin: 0 auto;
+    background: #CCC;
+}
+
+/* 导航块 */
+nav {
+    width: 100%; /* 宽度和浏览器一样宽 */
+    height: 42px;
+    background: rgb(28, 75, 169);
+}
+
+.navCon {
+    width: 1200px;
+    height: 42px;
+    margin: 0 auto;
+    color: #FFF;
+}
+
+/* 滚动文字 */
+.blank {
+    width: 1200px;
+    height: 30px;
+    margin: 0 auto;
+    background: #FFF;
+}
+
+/* 主体部分块 */
+.main {
+    width: 1200px;
+    overflow: hidden;
+    margin: 0px auto;
+}
+
+/* 主体部分的第一行 */
+#onerow {
+    width: 1200px;
+    height: 392px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.ppt1 {
+    background: #CCC;
+    width: 462px;
+    height: 392px;
+    float: left;
+}
+
+.onerowR {
+    background: #FFF;
+    width: 738px;
+    height: 392px;
+    float: left;
+}
+
+.imnews1 {
+    background: #CCC;
+    width: 720px;
+    height: 280px;
+    margin-bottom: 12px;
+    margin-left: 18px;
+}
+
+.ppt2 {
+    background: #CCC;
+    width: 720px;
+    height: 100px;
+    margin-left: 18px;
+}
+
+/* 主体部分的第二行 */
+#tworow {
+    width: 1200px;
+    height: 280px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.notice {
+    background: #CCC;
+    width: 462px;
+    height: 280px;
+    float: left;
+}
+
+.imnews2 {
+    background: #CCC;
+    width: 720px;
+    height: 280px;
+    margin-bottom: 12px;
+    margin-left: 18px;
+    float: left;
+}
+
+/* 主体部分的第三行 */
+#threerow {
+    width: 1200px;
+    height: 80px;
+    margin-bottom: 12px;
+}
+
+.mail {
+    width: 462px;
+    height: 80px;
+    float: left;
+    background: #CCC;
+}
+
+.threerowR {
+    background: #CCC;
+    width: 720px;
+    height: 80px;
+    margin-left: 18px;
+    float: left;
+}
+
+/* 主体部分的第四行 */
+#fourrow {
+    width: 1200px;
+    height: 120px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.product1, .product2 {
+    background: #CCC;
+    width: 388px;
+    height: 120px;
+    float: left;
+}
+
+.product2 {
+    margin-left: 18px;
+}
+
+/* 主体部分的第五行 */
+#fiverow {
+    width: 1200px;
+    height: 122px;
+    margin-bottom: 12px;
+    background: #CCC;
+}
+
+/* 友情链接 */
+.link {
+    background: #CCC;
+    width: 1200px;
+    height: 30px;
+    margin: 0px auto;
+    margin-bottom: 12px;
+}
+
+/* 页脚块 */
+footer {
+    width: 100%; /* 宽度和浏览器一样宽 */
+    height: 150px;
+    background: rgb(28, 75, 169);
+}
+
+.footerCon {
+    /* 页脚内容 */
+    width: 1200px;
+    height: 115px;
+    margin: 0 auto;
+    color: #FFF;
+}

@@ -1,0 +1,109 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学生信息表</title>
+    <style type="text/css">
+        body,h2,table,th,td {
+            margin: 0;
+            padding: 0
+        }
+        h2 {
+            text-align: center;
+        }
+        .gridtable { /*定义类选择器的样式，应用到表格上*/
+            width: 700px;
+            height: 200px;
+            margin: 0 auto;/*让表格在浏览器中水平居中*/
+            border: 1px solid #666;    /*给表格加边框线*/
+            border-collapse: collapse;    /*合并表格的边框线，双线变单线*/
+            font-family: "微软雅黑";
+            font-size: 14px;
+        }
+        .gridtable th,.gridtable td {/*设置表格单元格的样式*/
+            border: 1px solid #666;/* 给单元格加边框线*/
+            padding: 2px;/*设置单元格中的内容与边框线的距离*/
+        }
+        .gridtable th {
+            background: #dddddd;
+            /*设置表头单元格的背景色*/
+        }
+        .gridtable tr:hover {
+            background: #FF0; /*使鼠标移动到数据行上时高亮显示*/
+        }
+    </style>
+ </head>
+ <body>
+    <h2>学生信息表</h2>
+    <table class="gridtable">
+    <tr>
+        <th rowspan="2">学号</th>
+        <th colspan="3">个人信息</th>
+        <th colspan="3">入学信息</th>
+    </tr>
+    <tr>
+        <th>姓名</th>
+        <th>性别</th>
+        <th>年龄</th>
+        <th>班级</th>
+        <th>入学年月</th>
+        <th>宿舍号</th>
+    </tr>
+    <tr>
+        <td>2021010201</td>
+        <td>王大震</td>
+        <td>男</td>
+        <td>19</td>
+        <td>2021计应1班</td>
+        <td>2021年9月</td>
+        <td>201</td>
+    </tr>
+    <tr>
+        <td>2021010202</td>
+        <td>于雪靓</td>
+        <td>女</td>
+        <td>19</td>
+        <td>2021计应1班</td>
+        <td>2021年9月</td>
+        <td>201</td>
+    </tr>
+    <tr>
+        <td>2021010203</td>
+        <td>王攀岩</td>
+        <td>男</td>
+        <td>18</td>
+        <td>2021计应1班</td>
+        <td>2021年9月</td>
+        <td>202</td>
+    </tr>
+    <tr>
+        <td>2021010204</td>
+        <td>刘雪红</td>
+        <td>女</td>
+        <td>17</td>
+        <td>2021计应1班</td>
+        <td>2021年9月</td>
+        <td>502</td>
+    </tr>
+    <tr>
+        <td>2021010205</td>
+        <td>李子海</td>
+        <td>男</td>
+        <td>19</td>
+        <td>2021计应1班</td>
+        <td>2021年9月</td>
+        <td>202</td>
+    </tr>
+    <tr>
+        <td>2021010206</td>
+        <td>张君玉</td>
+        <td>女</td>
+        <td>18</td>
+        <td>2021计应1班</td>
+        <td>2021年9月</td>
+        <td>502</td>
+    </tr>
+    </table>
+ </body>
+ </html>

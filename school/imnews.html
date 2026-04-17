@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>imnews</title>
+    <style>
+        
+        body, ul, li, p, h2 {
+            margin: 0;
+            padding: 0;
+        }
+
+        ul, li {
+            list-style: none;
+        }
+        body {
+            background: url(images/bodybg.jpg);
+            font-family: "微软雅黑"; 
+            font-size: 14px; 
+            color: #000; 
+        }
+
+        a {
+            text-decoration: none;
+        }
+        .imnews {
+            width: 698px;
+            height: 236px;
+            border: 1px solid #ccc; 
+            padding: 5px 10px;
+            margin: 20px auto; 
+            background: #fff;
+        }
+        .imnews h2 {
+            position: relative; 
+            width: 688px;
+            height: 37px;
+            line-height: 37px; 
+            padding-left: 10px; 
+            border-bottom: 1px solid #ccc; 
+            background: url(images/head1.png) no-repeat left center; 
+            font-size: 14px;
+            color: #fff; 
+        }
+
+        
+        .imnews h2 .eng {
+            color: #737373; 
+            font-size: 14px;
+            padding-left: 50px;
+            font-weight: normal; 
+        }
+
+        .imnews h2 .more { /* 更多文字的样式 */
+            position: absolute;/* 绝对定位 */
+            top: 0;
+            right: 0px;
+            font-size: 12px;
+            color: #a0a0a0;
+            font-weight: normal;
+        }
+        .imnews h2 .more:hover {
+            color: red;
+        }
+        .imnews .newsimg { /* 左侧子块的样式 */
+            width: 240px;
+            height: 173px;
+            float: left;/* 左浮动 */
+            padding-top: 25px;
+        }
+        .txt { /* 图像下文字的样式 */
+            width: 240px;
+            height: 20px;
+            line-height: 20px;
+            padding-top: 5px;
+            font-size: 12px;
+            text-align: center;
+        }
+        .txt a {
+            color: #900;
+        }
+        .content { /* 右侧子块的样式 */
+            width: 438px;
+            height: 188px;
+            padding-left: 20px;
+            padding-top: 10px;
+            float: left; /* 左浮动 */
+        }
+        .content ul {
+            width: 438px;
+            height: 188px;
+        }
+        .content ul li {
+            width: 423px;
+            height: 30px;
+            line-height: 30px;
+            background: url("images/icon.png") no-repeat left center;
+            padding-left: 15px;
+        }
+        .content ul li a {
+            float: left; /* 左浮动 */
+            color: #3c3c3c; /* 转换为块元素 */
+            display: block;
+            width: 320px;
+            white-space: nowrap; /* 文本不换行 */
+            overflow: hidden; /* 溢出内容隐藏 */
+            text-overflow: ellipsis; /* 超出宽度的内容用省略号表示 */
+        }
+        .content ul li a:hover {
+            color: #1c4ba9;
+        }
+        .content ul li span {
+            color: #a0a0a0;
+            font-size: 11px;
+            float: right; /* 右浮动，使日期显示在右边 */
+        }
+    </style>
+</head>
+<body>
+    <div class="imnews">
+        <h2>学校要闻<span class="eng">|| &nbsp;College News</span><span><a class="more" href="#" target="_blank">更多&gt;&gt;</a></span></h2>
+        <div class="newsimg">
+            <img src="img/zhidaohui.png" width="240" height="130" alt="">
+            <p class="txt"><a href="#" title="我院召开2025年度国自科项目申报 第二次指导会" target="_blank">我院召开2025年度国自科项目申报 第二次指导会</a></p>
+        </div>
+        <div class="content">
+            <ul>
+                <li><span>2025-03-04</span><a href="#" title="我院召开2025年度国自科项目申报 第二次指导会" target="_blank">我院召开2025年度国自科项目申报 第二次指导会</a></li>
+                <li><span>2025-02-24</span><a href="#" title="我院举办2025年度国家自然科学基金申报专题指导会" target="_blank">我院举办2025年度国家自然科学基金申报专题指导会</a></li>
+                <li><span>2025-01-10</span><a href="news1.html" title="我校“智破寒冬，码启新程”创新训练冬令营开营" target="_blank">我校“智破寒冬，码启新程”创新训练冬令营开营</a></li>
+                <li><span>2024-12-31</span><a href="#" title="湘潭大学300余名学生开启鲲鹏专业认知实习之旅" target="_blank">湘潭大学300余名学生开启鲲鹏专业认知实习之旅</a></li>
+                <li><span>2024-12-18</span><a href="#" title="李澄清教授团队在信息论领域顶级期刊IEEE TIT发表论文" target="_blank">李澄清教授团队在信息论领域顶级期刊IEEE TIT发表论文</a></li>
+                <li><span>2024-12-18</span><a href="#" title="国际顶级会议录用胡凯教授课题组研究成果" target="_blank">国际顶级会议录用胡凯教授课题组研究成果</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

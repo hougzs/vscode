@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>学生信息注册</title>
+    <style>
+        .bg {
+            width: 800px;
+            height: 500px;
+            margin: 20px auto;
+            background: url(images/1.png) no-repeat;
+        }
+
+        form {
+            width: 600px;
+            height: 500px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            /* 控制标题 */
+            height: 50px;
+            line-height: 50px;
+            text-align: center;
+            font-size: 20px;
+            border-bottom: 2px solid #ccc;
+        }
+
+        .yelc {
+            color: #f00;
+            font-weight: bold;
+        }
+
+        p {
+            margin-top: 10px;
+        }
+
+        p span {
+            width: 85px;
+            display: inline-block;
+            /* 将行内元素转为行内块元素 */
+            text-align: right;
+            padding-right: 10px;
+        }
+
+        p input {
+            width: 200px;
+            height: 15px;
+            line-height: 15px;
+            border: 1px solid #d4cdba;
+            padding: 2px;
+            /* 设置输入框与输入内容之间拉开一些空间 */
+        }
+
+        p input.spe {
+            width: 15px;
+            height: 15px;
+            border: 0;
+            padding: 0;
+        }
+
+        p select {
+            width: 205px;
+            height: 25px;
+            line-height: 25px;
+            border: 1px solid #d4cdba;
+        }
+
+        .lucky{
+            width: 50px;
+            height: 24px;
+            border: 0;
+            padding: 0;
+        }
+
+        .btn input {
+            /* 设置两个按钮的宽高、边距及边框样式 */
+            width: 80px;
+            height: 30px;
+            background: #111ab5;
+            margin-top: 10px;
+            margin-left: 150px;
+            border-radius: 3px;
+            /* 设置圆角边框 */
+            font-size: 14px;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <div class="bg">
+        <form action="">
+            <h2>学生信息注册</h2>
+            <p class="yelc">请注意：带有*的项必须填写*</p>
+            
+            <p><span>昵称: *</span><input type="text" name="txtusername" value="" autofocus required></p>
+            <p><span>手机: *</span><input type="text" name="phone" required></p>
+            <p><span>姓名: *</span><input type="text" name="name" required></p>
+            <p><span>年龄: *</span><input type="number" name="age" required></p>
+            <p><span>出生日期: *</span><input type="date" name="birthday" required></p>
+            <p><span>电子邮箱: *</span><input type="email" name="email" required></p>
+            <p><span>学号: *</span><input type="text" name="studentId" required></p>
+            <p><span>籍贯: *</span><input type="text" name="hometown" required></p>
+            
+            <p>
+                <span>爱好: </span>
+                <input type="checkbox" name="hobby" value="reading" class="spe">阅读
+                <input type="checkbox" name="hobby" value="music" class="spe">音乐
+                <input type="checkbox" name="hobby" value="sports" class="spe">运动
+            </p>
+            
+            <p><span>喜欢的颜色: </span><input type="color" name="favcolor" class="lucky"></p>
+            
+            <p class="btn"><input type="submit" value="提交"></p>
+        </form>
+    </div>
+</body>
+</html>
